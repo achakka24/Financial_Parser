@@ -1,0 +1,5 @@
+=== Spending by Category ===
+UNKNOWN         : $0.00
+
+=== Top Spending Category ===
+UNKNOWN with total spend of $0.00

@@ -1,0 +1,33 @@
+{
+    "USD": {
+      "rate_to_usd": 1.0,
+      "symbols": ["$", "US$"],
+      "codes": ["USD"]
+    },
+    "EUR": {
+      "rate_to_usd": 1.08,
+      "symbols": ["€"],
+      "codes": ["EUR"]
+    },
+    "GBP": {
+      "rate_to_usd": 1.27,
+      "symbols": ["£"],
+      "codes": ["GBP", "GB£"]
+    },
+    "JPY": {
+      "rate_to_usd": 0.0065,
+      "symbols": ["¥"],
+      "codes": ["JPY"]
+    },
+    "CAD": {
+      "rate_to_usd": 0.74,
+      "symbols": ["C$"],
+      "codes": ["CAD"]
+    },
+    "INR": {
+      "rate_to_usd": 0.012,
+      "symbols": ["₹"],
+      "codes": ["INR", "Rs", "Rs."]
+    }
+  }
+  

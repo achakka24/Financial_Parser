@@ -1,0 +1,6 @@
+=== Spending by Category ===
+Travel          : $30.00
+Entertainment   : $5.00
+
+=== Top Spending Category ===
+Travel with total spend of $30.00

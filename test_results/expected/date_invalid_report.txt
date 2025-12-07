@@ -1,0 +1,5 @@
+=== Spending by Category ===
+Entertainment   : $40.00
+
+=== Top Spending Category ===
+Entertainment with total spend of $40.00

@@ -1,0 +1,7 @@
+=== Spending by Category ===
+Grocery         : $0.00
+Travel          : $0.00
+UNKNOWN         : $0.00
+
+=== Top Spending Category ===
+Grocery with total spend of $0.00

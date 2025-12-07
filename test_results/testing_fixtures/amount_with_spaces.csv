@@ -1,0 +1,5 @@
+date,merchant,amount
+2023-01-01,UBER *TRIP, $ 12.34
+2023-01-02,UBER *TRIP,$12.34 
+2023-01-03,UBER *TRIP,  12.34 USD 
+2023-01-04,UBER *TRIP,"   $   1,234.50"  

@@ -1,0 +1,5 @@
+=== Spending by Category ===
+Travel          : $43.83
+
+=== Top Spending Category ===
+Travel with total spend of $43.83

@@ -1,0 +1,6 @@
+pandas
+python-dateutil
+thefuzz
+dateparser
+unittest
+coverage

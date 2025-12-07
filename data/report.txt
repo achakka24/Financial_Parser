@@ -1,0 +1,11 @@
+=== Spending by Category ===
+Gas             : $80.00
+Grocery         : $55.50
+Travel          : $54.74
+Retail          : $47.11
+Entertainment   : $31.98
+Restaurant      : $15.50
+UNKNOWN         : $12.00
+
+=== Top Spending Category ===
+Gas with total spend of $80.00
