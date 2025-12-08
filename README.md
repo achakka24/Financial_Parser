@@ -22,7 +22,7 @@ A "dirty" transactions CSV, for example: data/transactions_dirty.csv, with:
   - Relaxed formats like:
     - Mon, 21 Jan 2017
     - September 22nd
-    - 1st April
+    - 1st April 2001
 
 - Merchant names with noise, such as:
   - UBER *TRIP
