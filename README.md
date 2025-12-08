@@ -1,10 +1,9 @@
 # Smart Financial Parser 💰
 ## Palo Alto Networks – FY26 Product Intern Case Study (Option 2)
 
-This project ingests a messy CSV of financial transactions and normalizes it into
-a clean dataset plus a human-readable spending report. It focuses on:
+This project ingests a messy CSV of financial transactions and normalizes it into a clean dataset plus a human-readable spending report. It focuses on:
 
-- Using leverage (libraries, small helpers) instead of 50+ if/else rules
+- Using leverage (pandas library and fuzzy logic) instead of 50+ if/else rules
 - Being robust against weird dates, merchants, and amounts
 - Testing with messy sample data and tests
 
@@ -89,16 +88,16 @@ From the project root:
 What this does:
 
 - Input
-    - Loads the messy CSV
+    - Loads the messy CSV (data/transactions_dirty.csv)
 - Output:
   - creates data/transactions_clean.csv
   - creates text report to data/report.txt (creating directories automatically if needed)
 - Logic:
     - Reads Merchant Names and Categories from data folder in csv format
-    - Reads Currency details and conversion from data folder in json format
+    - Reads Currency details and conversion rates from data folder in json format
     - Normalizes dates, amounts, and merchants
     - Assigns merchant categories
-    - Creates Spend report
+    - Creates Spending report
 
 
 ###  4. Design Choices (Technical Rationale)
@@ -128,7 +127,7 @@ If that fails, I fall back to dateparser, which is designed for more “relaxed�
 
 - September 22nd
 - Mon, 21 Jan 2017
-- 1st April
+- 1st April 2001
 
 In other words, if the date still looks like something a human would write, I give dateparser a chance to interpret it.
 
@@ -167,8 +166,8 @@ Merchant canonicalization (src/normalize_merchant.py) is done in two steps:
 
 1) Pre-cleaning (clean_merchant_string):
    - Uppercase
-   - Remove digits (e.g., store IDs like "123")
-   - Remove special characters such as "*" and extra spaces
+   - Remove digits
+   - Remove special characters and extra spaces
 
 2) Fuzzy matching with thefuzz:
    - Compare the cleaned name to a list base names from merchants_dataset.csv.
@@ -206,10 +205,10 @@ Used Unittest librarry for functional testings.
 - Negative test scenarios
 
 #### Test Results:
-- command: python3 -m tests.test_financial_parser
+- Command: python3 -m tests.test_financial_parser
 - Output: 
 
-    Running test for amount_invalid
+    "Running test for amount_invalid
 
     Running test for amount_with_different_currencies
 
@@ -230,9 +229,9 @@ Used Unittest librarry for functional testings.
 
     Ran 1 test in 1.460s
     
-    OK
+    OK"
 
-- command: Coverage report
+- Command: Coverage report
 - Output: 
 
     | File                           |  Stmts  |  Miss  |  Cover  |
@@ -279,6 +278,16 @@ Used Unittest librarry for functional testings.
 **Dataset Used**
 
 I used www.kaggle.com ( publicly owned) to download credit card transactions and filtered the columns to extract Merchants and Merchat Category
+
+**Data Generation Commands:**
+- python scirpt/gen.py (generated dirty transaction file with sample data)
+
+    -   Output File: data/transactions_dirty.csv
+
+- python script/filter_dataset.py
+
+    - Reads configuration from data/synthetic_data/synthetic_transactions_truncated.csv 
+    - Output File: data/synthetic_data/merchants_dataset.csv
 
 
 ### 7. AI Usage
