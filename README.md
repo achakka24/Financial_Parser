@@ -152,6 +152,8 @@ Example behaviors:
 - "1,234.56"      → 1234.56
 - "  6.00 "       → 6.00
 
+**Converts all currencies to USD by default for consistency**
+
 Failure policy:
 - If parsing fails or the string is empty, the amount becomes 0.00
 
